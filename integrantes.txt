@@ -1,1 +1,6 @@
-sii, que emoción es mi primer commit, Mauricio Torres, Vicente Vidal, Bastian Valdés
+sii, que emoción es mi primer commit, Mauricio Torres, Vicente Vidal, Bastian Valdés.
+
+y ahora que hago...
+
+hello world!
+linea para rellenar archivo en el branch nuevo
